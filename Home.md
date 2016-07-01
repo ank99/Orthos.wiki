@@ -1,4 +1,4 @@
-# Welcome to the Orthos!
+# Welcome to Orthos (Ορθός)!
 
 What is this?
 
